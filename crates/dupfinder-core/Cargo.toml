@@ -1,0 +1,19 @@
+[package]
+name = "dupfinder-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Ultra-fast cross-platform duplicate file finder and safe trash remover"
+
+[dependencies]
+blake3.workspace = true
+jwalk.workspace = true
+rayon.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+trash.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+filetime.workspace = true

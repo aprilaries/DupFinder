@@ -1,0 +1,15 @@
+# Rust / Cargo
+target/
+apps/dupfinder-gui/src-tauri/target/
+apps/dupfinder-gui/src-tauri/gen/schemas/
+
+# Node / Vite
+node_modules/
+.pnpm-store/
+apps/dupfinder-gui/node_modules/
+apps/dupfinder-gui/dist/
+
+# macOS bundle & OS files
+DupFinder.app/
+.DS_Store
+*.log

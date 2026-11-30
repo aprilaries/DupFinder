@@ -1,0 +1,18 @@
+[package]
+name = "dupfinder-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "CLI for DupFinder"
+
+[[bin]]
+name = "dupfinder"
+path = "src/main.rs"
+
+[dependencies]
+dupfinder-core = { path = "../dupfinder-core" }
+clap.workspace = true
+indicatif.workspace = true
+serde_json.workspace = true
+rayon.workspace = true
